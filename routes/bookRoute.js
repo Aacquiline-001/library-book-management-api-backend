@@ -17,7 +17,7 @@ function validate_book(book,books,exclude_book)
         errors.push("Author cannot be empty");
     if(book.category.trim()==="")
         errors.push("Category cannot be empty");
-    if(parseInt(book.price)<0)
+    if(parseInt(book.price)<=0)
         errors.push("Invalid book price");
     if(book.available !== true && book.available !== false)
         errors.push("Invalid availability status");
